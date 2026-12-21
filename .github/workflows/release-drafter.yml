@@ -28,7 +28,7 @@ jobs:
       cancel-in-progress: false
     steps:
       - name: 📝 Update release draft
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         with:
           commitish: master
 
@@ -48,4 +48,4 @@ jobs:
       cancel-in-progress: true
     steps:
       - name: 🏷️ Label pull request
-        uses: release-drafter/release-drafter/autolabeler@v7
+        uses: release-drafter/release-drafter/autolabeler@v8
